@@ -1,0 +1,29 @@
+Cypress.Commands.add("login", () => {
+
+  const email = Cypress.env("PAKWHEELS_EMAIL");
+  const password = Cypress.env("PAKWHEELS_PASSWORD");
+
+  if (!email || !password) {
+    throw new Error("Please configure PakWheels credentials in the .env file");
+  }
+
+  // Open login form
+  cy.contains("Sign In").click();
+  cy.contains("Continue with Email").click();
+
+  // Enter login credentials
+  cy.get('input[name="username"]').type(email);
+  cy.get('input[name="password"]').type(password);
+
+  // Submit login form
+  cy.get("#email-submit-btn").click();
+
+});
+
+Cypress.Commands.add("handlePopup", () => {
+  cy.get("body").then(($body) => {
+    if ($body.find(".deny-btn:visible").length > 0) {
+      cy.get(".deny-btn:visible").click();
+    }
+  });
+});
