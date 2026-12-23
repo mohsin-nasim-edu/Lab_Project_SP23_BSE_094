@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="runner.RunCucumberTest" time="3.274" tests="17" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="runner.RunCucumberTest" time="0.799" tests="17" errors="0" skipped="14" failures="0">
   <properties>
     <property name="java.specification.version" value="27"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-27.0.1.1\bin"/>
-    <property name="sun.java.command" value="C:\Users\Dell i7\AppData\Local\Temp\surefire15429637764146890881\surefirebooter-20261219173358068_3.jar C:\Users\Dell i7\AppData\Local\Temp\surefire15429637764146890881 2026-12-19T17-33-57_715-jvmRun1 surefire-20261219173358068_1tmp surefire_0-20261219173358068_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\Dell i7\AppData\Local\Temp\surefire7905519490113532714\surefirebooter-20261223113440229_3.jar C:\Users\Dell i7\AppData\Local\Temp\surefire7905519490113532714 2026-12-23T11-34-40_032-jvmRun1 surefire-20261223113440229_1tmp surefire_0-20261223113440229_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\Dell i7\Desktop\8th Semester\AST\Lab_Project_SP23_BSE_094\Part-A-Cucumber\target\test-classes;C:\Users\Dell i7\Desktop\8th Semester\AST\Lab_Project_SP23_BSE_094\Part-A-Cucumber\target\classes;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Dell i7\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.20.1\cucumber-junit-platform-engine-7.20.1.jar;C:\Users\Dell i7\.m2\repository\org\junit\platform\junit-platform-engine\1.11.2\junit-platform-engine-1.11.2.jar;C:\Users\Dell i7\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Dell i7\.m2\repository\org\junit\platform\junit-platform-commons\1.11.2\junit-platform-commons-1.11.2.jar;C:\Users\Dell i7\.m2\repository\org\junit\platform\junit-platform-suite\1.11.4\junit-platform-suite-1.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\platform\junit-platform-suite-api\1.11.4\junit-platform-suite-api-1.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.11.4\junit-platform-suite-engine-1.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.11.4\junit-platform-suite-commons-1.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\platform\junit-platform-launcher\1.11.4\junit-platform-launcher-1.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\Dell i7\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\Dell i7\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\Dell i7\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Dell i7\AppData\Local\Temp\surefire15429637764146890881\surefirebooter-20261219173358068_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Dell i7\AppData\Local\Temp\surefire7905519490113532714\surefirebooter-20261223113440229_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="27.0.1.1+4-22"/>
@@ -45,12 +45,13 @@
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
     <property name="java.io.tmpdir" value="C:\Users\DELLI7~1\AppData\Local\Temp\"/>
     <property name="java.version" value="27.0.1.1"/>
+    <property name="cucumber.filter.tags" value="@smoke"/>
     <property name="user.dir" value="C:\Users\Dell i7\Desktop\8th Semester\AST\Lab_Project_SP23_BSE_094\Part-A-Cucumber"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-27.0.1.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Python314\Scripts\;C:\Python314\;C:\Windows\system32;C:\Program Files\Java\jdk-27.0.1.1\bin;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\dotnet\;C:\Program Files\WSL\;C:\Tools\apache-maven-3.10.3\bin;C:\Users\Dell i7\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Dell i7\AppData\Local\Programs\Python\Python313\;C:\Users\Dell i7\AppData\Local\pnpm\bin;C:\Users\Dell i7\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell i7\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Dell i7\AppData\Local\GitHubDesktop\bin;C:\flutter\bin;C:\Android\Sdk\platform-tools;C:\Android\Sdk\cmdline-tools\latest\bin;C:\Android\Sdk\emulator;C:\Users\Dell i7\AppData\Roaming\npm;C:\Users\Dell i7\AppData\Local\Pub\Cache\bin;C:\Users\Dell i7\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\Dell i7\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\Dell i7\AppData\Local\Pandoc\;c:\Users\Dell i7\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;c:\Users\Dell i7\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\Dell i7\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-27.0.1.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Python314\Scripts\;C:\Python314\;C:\Windows\system32;C:\Program Files\Java\jdk-27.0.1.1\bin;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\dotnet\;C:\Program Files\WSL\;C:\Tools\apache-maven-3.10.3\bin;C:\Users\Dell i7\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Dell i7\AppData\Local\Programs\Python\Python313\;C:\Users\Dell i7\AppData\Local\pnpm\bin;C:\Users\Dell i7\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell i7\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Dell i7\AppData\Local\GitHubDesktop\bin;C:\flutter\bin;C:\Android\Sdk\platform-tools;C:\Android\Sdk\cmdline-tools\latest\bin;C:\Android\Sdk\emulator;C:\Users\Dell i7\AppData\Roaming\npm;C:\Users\Dell i7\AppData\Local\Pub\Cache\bin;C:\Users\Dell i7\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\Dell i7\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\Dell i7\AppData\Local\Pandoc\;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
     <property name="java.vendor" value="Oracle Corporation"/>
@@ -59,20 +60,20 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="71.0"/>
   </properties>
-  <testcase name="Add one item to the cart" classname="Shopping Cart" time="0.774">
+  <testcase name="Add one item to the cart" classname="Shopping Cart" time="0.219">
     <system-out><![CDATA[
 @smoke @regression
-Scenario: Add one item to the cart           &amp#27;[90m# features/cart.feature:11&amp#27;[0m
+Scenario: Add one item to the cart           &amp#27;[90m# features/cart.feature:12&amp#27;[0m
   &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m       &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
   &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
   &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m       &amp#27;[90m# steps.CartStepDefinitions.cart_should_contain_item(int,java.lang.String)&amp#27;[0m
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m         &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Add the same item twice" classname="Shopping Cart" time="0.032">
+  <testcase name="Add the same item twice" classname="Shopping Cart" time="0.026">
     <system-out><![CDATA[
 @smoke @regression
-Scenario: Add the same item twice            &amp#27;[90m# features/cart.feature:17&amp#27;[0m
+Scenario: Add the same item twice            &amp#27;[90m# features/cart.feature:18&amp#27;[0m
   &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m       &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
   &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m  &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
@@ -80,193 +81,56 @@ Scenario: Add the same item twice            &amp#27;[90m# features/cart.feature
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m4&amp#27;[0m         &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Remove an item from the cart" classname="Shopping Cart" time="0.037">
-    <system-out><![CDATA[
-@regression
-Scenario: Remove an item from the cart            &amp#27;[90m# features/cart.feature:24&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m            &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m     &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer removes &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m from the cart&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.customer_removes_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m            &amp#27;[90m# steps.CartStepDefinitions.cart_should_contain_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m              &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-]]></system-out>
+  <testcase name="Remove an item from the cart" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Empty cart has zero total" classname="Shopping Cart" time="0.036">
+  <testcase name="Empty cart has zero total" classname="Shopping Cart" time="0.022">
     <system-out><![CDATA[
 @smoke @regression
-Scenario: Empty cart has zero total          &amp#27;[90m# features/cart.feature:31&amp#27;[0m
+Scenario: Empty cart has zero total          &amp#27;[90m# features/cart.feature:32&amp#27;[0m
   &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m       &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
   &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer checks the cart subtotal&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.customer_checks_subtotal()&amp#27;[0m
   &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should be empty&amp#27;[0m              &amp#27;[90m# steps.CartStepDefinitions.cart_should_be_empty()&amp#27;[0m
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m         &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Calculate subtotal for mixed items" classname="Shopping Cart" time="0.071">
-    <system-out><![CDATA[
-@regression
-Scenario: Calculate subtotal for mixed items                          &amp#27;[90m# features/cart.feature:37&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                                &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                                 &amp#27;[90m# steps.CartStepDefinitions.customer_adds_these_items(io.cucumber.datatable.DataTable)&amp#27;[0m
-    | item     | quantity |
-    | Pen      | 1        |
-    | Notebook | 3        |
-    | Backpack | 1        |
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer checks the cart subtotal&amp#27;[0m                          &amp#27;[90m# steps.CartStepDefinitions.customer_checks_subtotal()&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.cart_should_contain_mixed_items(int,java.lang.String,int,java.lang.String,int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m57&amp#27;[0m                                 &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-]]></system-out>
+  <testcase name="Calculate subtotal for mixed items" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Charge shipping for a subtotal below $50" classname="Shopping Cart" time="0.143">
-    <system-out><![CDATA[
-@regression
-Scenario: Charge shipping for a subtotal below $50 &amp#27;[90m# features/cart.feature:48&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m             &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m      &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m   &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer checks the cart total&amp#27;[0m          &amp#27;[90m# steps.CartStepDefinitions.customer_checks_total()&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m17&amp#27;[0m             &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m               &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart final total should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m22&amp#27;[0m           &amp#27;[90m# steps.CartStepDefinitions.cart_final_total_should_be(int)&amp#27;[0m
-]]></system-out>
+  <testcase name="Charge shipping for a subtotal below $50" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Provide free shipping for a subtotal of $50 or more" classname="Shopping Cart" time="0.026">
-    <system-out><![CDATA[
-@regression
-Scenario: Provide free shipping for a subtotal of $50 or more &amp#27;[90m# features/cart.feature:57&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                        &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m4&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m            &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m              &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer checks the cart total&amp#27;[0m                     &amp#27;[90m# steps.CartStepDefinitions.customer_checks_total()&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m60&amp#27;[0m                        &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                          &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart final total should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m60&amp#27;[0m                      &amp#27;[90m# steps.CartStepDefinitions.cart_final_total_should_be(int)&amp#27;[0m
-]]></system-out>
+  <testcase name="Provide free shipping for a subtotal of $50 or more" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Reject adding an item with zero quantity" classname="Shopping Cart" time="0.076">
-    <system-out><![CDATA[
-@negative
-Scenario: Reject adding an item with zero quantity              &amp#27;[90m# features/cart.feature:68&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                          &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                    &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should reject the request&amp#27;[0m                       &amp#27;[90m# steps.CartStepDefinitions.cart_should_reject_request()&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"Quantity must be at least 1"&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.error_message_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Reject adding an item with zero quantity" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Reject adding more than 10 units of an item" classname="Shopping Cart" time="0.043">
-    <system-out><![CDATA[
-@negative
-Scenario: Reject adding more than 10 units of an item      &amp#27;[90m# features/cart.feature:74&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                     &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m10&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m             &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m               &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should reject the request&amp#27;[0m                  &amp#27;[90m# steps.CartStepDefinitions.cart_should_reject_request()&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"Maximum quantity is 10"&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.error_message_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Reject adding more than 10 units of an item" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Reject an invalid discount code" classname="Shopping Cart" time="0.082">
-    <system-out><![CDATA[
-@negative
-Scenario: Reject an invalid discount code           &amp#27;[90m# features/cart.feature:81&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m              &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m  &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Headphones"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m  &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"BADCODE"&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.customer_applies_discount_code(java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should reject the request&amp#27;[0m           &amp#27;[90m# steps.CartStepDefinitions.cart_should_reject_request()&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe error message should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid code"&amp#27;[0m    &amp#27;[90m# steps.CartStepDefinitions.error_message_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Reject an invalid discount code" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Removed item should not appear in the cart" classname="Shopping Cart" time="0.101">
-    <system-out><![CDATA[
-@negative @regression
-Scenario: Removed item should not appear in the cart &amp#27;[90m# features/cart.feature:89&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m               &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m        &amp#27;[90m# steps.CartStepDefinitions.customer_adds_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer removes &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m from the cart&amp#27;[0m    &amp#27;[90m# steps.CartStepDefinitions.customer_removes_item(int,java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart should not contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m             &amp#27;[90m# steps.CartStepDefinitions.cart_should_not_contain_item(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Removed item should not appear in the cart" classname="Shopping Cart" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Example #1.1" classname="Examples" time="0.086">
-    <system-out><![CDATA[
-@regression
-Scenario Outline: Apply discount code to the cart                           &amp#27;[90m# features/cart.feature:108&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Pens, &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m Notebooks, &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Backpacks and &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Headphones&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.cart_contains_items_for_discount(int,int,int,int)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m                          &amp#27;[90m# steps.CartStepDefinitions.customer_applies_discount_code(java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m50&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount amount should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_amount_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$45.00&amp#27;[0m                              &amp#27;[90m# steps.CartStepDefinitions.discounted_subtotal_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m                                        &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount error should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_error_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Example #1.1" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Example #1.2" classname="Examples" time="0.044">
-    <system-out><![CDATA[
-@regression
-Scenario Outline: Apply discount code to the cart                           &amp#27;[90m# features/cart.feature:109&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Pens, &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Notebooks, &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Backpacks and &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Headphones&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.cart_contains_items_for_discount(int,int,int,int)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m                          &amp#27;[90m# steps.CartStepDefinitions.customer_applies_discount_code(java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m100&amp#27;[0m                                     &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount amount should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$10.00&amp#27;[0m                                  &amp#27;[90m# steps.CartStepDefinitions.discount_amount_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$90.00&amp#27;[0m                              &amp#27;[90m# steps.CartStepDefinitions.discounted_subtotal_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                                        &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount error should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_error_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Example #1.2" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Example #1.3" classname="Examples" time="0.162">
-    <system-out><![CDATA[
-@regression
-Scenario Outline: Apply discount code to the cart                           &amp#27;[90m# features/cart.feature:110&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m7&amp#27;[0m&amp#27;[32m Pens, &amp#27;[0m&amp#27;[32m&amp#27;[1m9&amp#27;[0m&amp#27;[32m Notebooks, &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Backpacks and &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Headphones&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.cart_contains_items_for_discount(int,int,int,int)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE20"&amp#27;[0m                          &amp#27;[90m# steps.CartStepDefinitions.customer_applies_discount_code(java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m99&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount amount should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_amount_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$99.00&amp#27;[0m                              &amp#27;[90m# steps.CartStepDefinitions.discounted_subtotal_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                                        &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount error should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_error_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Example #1.3" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Example #1.4" classname="Examples" time="0.326">
-    <system-out><![CDATA[
-@regression
-Scenario Outline: Apply discount code to the cart                           &amp#27;[90m# features/cart.feature:111&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Pens, &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Notebooks, &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Backpacks and &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Headphones&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.cart_contains_items_for_discount(int,int,int,int)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE20"&amp#27;[0m                          &amp#27;[90m# steps.CartStepDefinitions.customer_applies_discount_code(java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m100&amp#27;[0m                                     &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount amount should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$20.00&amp#27;[0m                                  &amp#27;[90m# steps.CartStepDefinitions.discount_amount_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$80.00&amp#27;[0m                              &amp#27;[90m# steps.CartStepDefinitions.discounted_subtotal_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                                        &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount error should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_error_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Example #1.4" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Example #1.5" classname="Examples" time="0.104">
-    <system-out><![CDATA[
-@regression
-Scenario Outline: Apply discount code to the cart                           &amp#27;[90m# features/cart.feature:112&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Pens, &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Notebooks, &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Backpacks and &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Headphones&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.cart_contains_items_for_discount(int,int,int,int)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"BADCODE"&amp#27;[0m                         &amp#27;[90m# steps.CartStepDefinitions.customer_applies_discount_code(java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m100&amp#27;[0m                                     &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount amount should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_amount_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$100.00&amp#27;[0m                             &amp#27;[90m# steps.CartStepDefinitions.discounted_subtotal_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                                        &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount error should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid code"&amp#27;[0m                           &amp#27;[90m# steps.CartStepDefinitions.discount_error_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Example #1.5" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
-  <testcase name="Example #1.6" classname="Examples" time="0.044">
-    <system-out><![CDATA[
-@regression
-Scenario Outline: Apply discount code to the cart                           &amp#27;[90m# features/cart.feature:113&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer has an empty cart&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.customer_has_empty_cart()&amp#27;[0m
-  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Pens, &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m Notebooks, &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m Backpacks and &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m Headphones&amp#27;[0m &amp#27;[90m# steps.CartStepDefinitions.cart_contains_items_for_discount(int,int,int,int)&amp#27;[0m
-  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m                            &amp#27;[90m# steps.CartStepDefinitions.customer_applies_discount_code(java.lang.String)&amp#27;[0m
-  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart subtotal should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m50&amp#27;[0m                                      &amp#27;[90m# steps.CartStepDefinitions.cart_subtotal_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount amount should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_amount_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$50.00&amp#27;[0m                              &amp#27;[90m# steps.CartStepDefinitions.discounted_subtotal_should_be(java.math.BigDecimal)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping cost should be $&amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                                        &amp#27;[90m# steps.CartStepDefinitions.shipping_cost_should_be(int)&amp#27;[0m
-  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discount error should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m                                   &amp#27;[90m# steps.CartStepDefinitions.discount_error_should_be(java.lang.String)&amp#27;[0m
-]]></system-out>
+  <testcase name="Example #1.6" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@smoke&apos; did not match this scenario"/>
   </testcase>
 </testsuite>

@@ -6,7 +6,7 @@ describe("Pakwheels Navigation Tests", () => {
     cy.visit("/");
 
     // click allow button on the notification popup
-    // cy.handlePopup();
+    cy.handlePopup();
 
     // Click a category link
     cy.contains("li.dropdown > a", "New Cars").click();
@@ -24,7 +24,7 @@ describe("Pakwheels Navigation Tests", () => {
     cy.visit("/");
 
     // click allow button on the notification popup
-    // cy.handlePopup();
+    cy.handlePopup();
 
     // 1. Click a category link
     cy.contains("li.dropdown > a", "New Cars").click();

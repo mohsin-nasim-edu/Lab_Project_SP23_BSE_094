@@ -22,8 +22,12 @@ Cypress.Commands.add("login", () => {
 
 Cypress.Commands.add("handlePopup", () => {
   cy.get("body").then(($body) => {
-    if ($body.find(".deny-btn:visible").length > 0) {
-      cy.get(".deny-btn:visible").click();
+    const popupButton = $body.find(
+      ".notification-prompt .deny-btn"
+    );
+
+    if (popupButton.length > 0) {
+      cy.wrap(popupButton).click({ force: true });
     }
   });
 });
