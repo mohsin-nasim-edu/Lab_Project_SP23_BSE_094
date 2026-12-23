@@ -29,4 +29,4 @@
 
 ## Folder `Part-C-DVWA`
 - Contains the Word file containing the full Part-C and all the DVWA related things:
-    - [Part C Word File](/Part-C-DVWA/SP23-BSE-094(DVWA).docx)
+    - [Part C Word File](/Part-C-DVWA/SP23-BSE-094(Part-C-DVWA).docx)
